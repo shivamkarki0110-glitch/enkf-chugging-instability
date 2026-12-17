@@ -1,0 +1,12 @@
+# Python environment and editor settings
+.venv/
+.idea/
+__pycache__/
+.DS_Store
+
+# Backups and scratch files (git keeps the history instead)
+chug_v*.py
+main.py
+test_random.py
+combustor_stage1.py
+practice.py
